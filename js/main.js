@@ -1,12 +1,14 @@
 $(function () {
     $('#hjg').fullpage({
         anchors: ['menu1', 'menu2', 'menu3', 'menu4'],
+        navigation: true,
         navigationPosition: 'left',
         navigationTooltips: ['영역1', '영역2', '영역3', '영역4'],
         keyboardScrolling: false,
         autoScrolling: true,
         fitToSection: true,
         scrollingSpeed: 700,
+        responsiveWidth: 768, // 768px 미만(모바일)에서 일반 스크롤로 자동 전환
         afterLoad: function (anchorLink, index) {
             if (index > 1) {
                 $('header').removeClass('on');
@@ -15,6 +17,7 @@ $(function () {
             }
         }
     });
+
 
     $('.main2-2 img').on('mouseenter', function () {
         $('.bg2').addClass('on');
